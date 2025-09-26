@@ -1,0 +1,7 @@
+.center-box {
+  height: 100vh;
+  margin: -8px; /* remove global wrap padding affection */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

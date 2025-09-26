@@ -1,0 +1,15 @@
+{
+  "name": "my-monorepo",
+  "private": true,
+  "workspaces": [
+    "back-end",
+    "front-end"
+  ],
+  "scripts": {
+    "install:be": "scripts/install-be.sh",
+    "install:all": "npm i & scripts/install-be.sh",
+    "start:dev:be": "npm --workspace back-end run start:dev",
+    "start:dev:fe": "npm --workspace front-end run dev",
+    "start:dev": "npm run start:dev:be & npm run start:dev:fe"
+  }
+}
